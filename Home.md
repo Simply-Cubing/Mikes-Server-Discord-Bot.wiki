@@ -8,7 +8,7 @@ In the future the bot will likely have minigames and fun activities but for now 
 
 **## Command list:**
 
-——————————————————————————-——————————————————————————-——————————————————————————-——————————————————————————-
+——————————————————————————-——————————————————————————-————————————
 
 **/help**: takes you to this github wiki
 
@@ -16,7 +16,7 @@ In the future the bot will likely have minigames and fun activities but for now 
 
 None
 
-——————————————————————————-——————————————————————————-——————————————————————————-——————————————————————————-
+——————————————————————————-——————————————————————————-————————————
 
 **/ban**: allows moderators/admins to ban users, REQUIRES the “ban_members” discord permission
  
@@ -26,7 +26,7 @@ reason: reason for ban
 
 user: user to ban
 
-——————————————————————————-——————————————————————————-——————————————————————————-——————————————————————————-
+——————————————————————————-——————————————————————————-————————————
 
 **/warn**: allows moderators/admins to warn users for misbehaviour, REQUIRES the “ban_members discord permission”
 
@@ -36,7 +36,7 @@ reason: reason for warning
 
 user: user to warn
 
-——————————————————————————-——————————————————————————-——————————————————————————-——————————————————————————-
+——————————————————————————-——————————————————————————-————————————
 
 **/submit_appeal**: allows users to submit appeals to be unbanned if a user was banned in the server. 
 
@@ -48,7 +48,7 @@ unban_reason = reason the user should be unbanned,
 
 additional_info (OPTIONAL): allows users to provide additional info that doesn’t fit with one of those parameters OR if ban_reason = “OTHER” allows the user to type their cause of ban in their own words
 
-——————————————————————————-——————————————————————————-——————————————————————————-——————————————————————————-
+——————————————————————————-——————————————————————————-————————————
 
 **/deny**: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
 
@@ -58,7 +58,7 @@ reason: Reason for denial
 
 user: User whose appeal you’d like to deny
 
-——————————————————————————-——————————————————————————-——————————————————————————-——————————————————————————-
+——————————————————————————-——————————————————————————-————————————
 
 **/accept**: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
 

@@ -50,7 +50,7 @@ additional_info (OPTIONAL): allows users to provide additional info that doesn�
 
 ——————————————————————————-——————————————————————————-—————
 
-**/deny**: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
+```/deny```: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
 
 **Parameters:**
 

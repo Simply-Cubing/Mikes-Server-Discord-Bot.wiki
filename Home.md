@@ -10,7 +10,7 @@ In the future the bot will likely have minigames and fun activities but for now 
 
 ——————————————————————————-——————————————————————————-—————
 
-```**/help**```: takes you to this github wiki
+```/help```: takes you to this github wiki
 
 **Parameters:**
 
@@ -18,7 +18,7 @@ None
 
 ——————————————————————————-——————————————————————————-—————
 
-**/ban**: allows moderators/admins to ban users, REQUIRES the “ban_members” discord permission
+```/ban```: allows moderators/admins to ban users, REQUIRES the “ban_members” discord permission
  
 **Parameters:**
 
@@ -28,7 +28,7 @@ user: user to ban
 
 ——————————————————————————-——————————————————————————-—————
 
-**/warn**: allows moderators/admins to warn users for misbehaviour, REQUIRES the “ban_members discord permission”
+```/warn```: allows moderators/admins to warn users for misbehaviour, REQUIRES the “ban_members discord permission”
 
 **Parameters:**
 
@@ -38,7 +38,7 @@ user: user to warn
 
 ——————————————————————————-——————————————————————————-—————
 
-**/submit_appeal**: allows users to submit appeals to be unbanned if a user was banned in the server. 
+```/submit_appeal```: allows users to submit appeals to be unbanned if a user was banned in the server. 
 
 **Parameters: **
 
@@ -60,7 +60,7 @@ user: User whose appeal you’d like to deny
 
 ——————————————————————————-——————————————————————————-—————
 
-**/accept**: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
+```/accept```: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
 
 **Parameters:**
 

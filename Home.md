@@ -2,7 +2,7 @@ Welcome to the Mikes-Server-Discord-Bot wiki!
 
 **# Use:**
 
-Discord Bot designed specifically for Mike’s Server, hosted with uptime robot. Currently includes moderation features for admins and also reaction roles (for annoucement pings).
+Discord Bot designed specifically for Mike’s Server. Currently includes moderation features for admins and also reaction roles (for annoucement pings).
 
 In the future the bot will likely have minigames and fun activities but for now most features are primarily designed for admins to have more control of the moderation and environment of the server.
 

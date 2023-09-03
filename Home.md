@@ -10,7 +10,7 @@ In the future the bot will likely have minigames and fun activities but for now 
 
 ——————————————————————————-——————————————————————————-—————
 
-**/help**: takes you to this github wiki
+```**/help**```: takes you to this github wiki
 
 **Parameters:**
 

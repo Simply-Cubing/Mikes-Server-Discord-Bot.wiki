@@ -18,7 +18,7 @@ None
 
 ——————————————————————————-——————————————————————————-—————
 
-```/ban```: allows moderators/admins to ban users, REQUIRES the “ban_members” discord permission
+```/ban```: allows moderators/admins to ban users, REQUIRES: ```ban_members``` discord permission
  
 **Parameters:**
 
@@ -28,7 +28,7 @@ user: user to ban
 
 ——————————————————————————-——————————————————————————-—————
 
-```/warn```: allows moderators/admins to warn users for misbehaviour, REQUIRES the “ban_members discord permission”
+```/warn```: allows moderators/admins to warn users for misbehaviour, REQUIRES: ```ban_members``` discord permission
 
 **Parameters:**
 
@@ -50,7 +50,7 @@ additional_info (OPTIONAL): allows users to provide additional info that doesn�
 
 ——————————————————————————-——————————————————————————-—————
 
-```/deny```: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
+```/deny```: allows admins/moderators to deny ban appeals, REQUIRES: ```ban_members``` discord permission
 
 **Parameters:**
 
@@ -60,7 +60,7 @@ user: User whose appeal you’d like to deny
 
 ——————————————————————————-——————————————————————————-—————
 
-```/accept```: allows admins/moderators to deny ban appeals, REQUIRES: “ban_members” permission
+```/accept```: allows admins/moderators to deny ban appeals, REQUIRES: ```ban_members``` discord permission
 
 **Parameters:**
 

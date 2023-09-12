@@ -2,7 +2,7 @@ Welcome to the Mikes-Server-Discord-Bot wiki!
 
 **# Use:**
 
-Discord Bot designed specifically for Mike’s Server. Currently includes moderation features for admins and also reaction roles (for annoucement pings).
+Discord Bot designed specifically for Mike’s Server. Currently includes moderation features for admins and also reaction roles (for annoucement pings). A ticketing system as well.
 
 In the future the bot will likely have minigames and fun activities but for now most features are primarily designed for admins to have more control of the moderation and environment of the server.
 
@@ -22,9 +22,9 @@ None
  
 **Parameters:**
 
-reason: reason for ban
+reason: reason for ban (type: string)
 
-user: user to ban
+user: user to ban (type: discord.Member)
 
 ——————————————————————————-——————————————————————————-—————
 
@@ -32,9 +32,9 @@ user: user to ban
 
 **Parameters:**
 
-reason: reason for warning
+reason: reason for warning (type: string)
 
-user: user to warn
+user: user to warn (type: discord.Member)
 
 ——————————————————————————-——————————————————————————-—————
 
@@ -42,11 +42,11 @@ user: user to warn
 
 **Parameters: **
 
-ban_reason = reason the user was banned (multiple choice or OTHER), (own perspective)
+ban_reason = reason the user was banned (multiple choice or OTHER), (own perspective) (type: discord choice)
 
-unban_reason = reason the user should be unbanned, 
+unban_reason = reason the user should be unbanned, (type: string)
 
-additional_info (OPTIONAL): allows users to provide additional info that doesn’t fit with one of those parameters OR if ban_reason = “OTHER” allows the user to type their cause of ban in their own words
+additional_info (OPTIONAL): allows users to provide additional info that doesn’t fit with one of those parameters OR if ban_reason = “OTHER” allows the user to type their cause of ban in their own words (type: string)
 
 ——————————————————————————-——————————————————————————-—————
 
@@ -54,9 +54,9 @@ additional_info (OPTIONAL): allows users to provide additional info that doesn�
 
 **Parameters:**
 
-reason: Reason for denial
+reason: Reason for denial (type: string)
 
-user: User whose appeal you’d like to deny
+user: User whose appeal you’d like to deny (type: discord.Member)
 
 ——————————————————————————-——————————————————————————-—————
 
@@ -64,11 +64,29 @@ user: User whose appeal you’d like to deny
 
 **Parameters:**
 
-reason: Reason for acceptance
+reason: Reason for acceptance (type: string)
 
-user: User whose appeal you’d like to accept
+user: User whose appeal you’d like to accept (type: discord.Member)
 
+——————————————————————————-——————————————————————————-—————
+```/ticket```: allows all users to join a private channel with the server admins to report users, suggest server ideas, or talk about miscellaneous things
 
+**Buttons**
+
+Suggestion Ticket: joins the suggestion room
+
+Report Ticket: joins the user report room
+
+Miscellaneous Ticket: joins the miscellaneous ticket room
+
+Misusage of this command will result in a warning
+
+——————————————————————————-——————————————————————————-—————
+```/purge```: allows admins to delete any amount of messages, REQUIRES: ```ban_members``` discord permission
+
+**Parameters**
+
+limit: number of messages you want to delete (type: integer)
 
 
 

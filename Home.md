@@ -40,7 +40,7 @@ user: user to warn (type: discord.Member)
 
 ```/submit_appeal```: allows users to submit appeals to be unbanned if a user was banned in the server. 
 
-**Parameters: **
+**Parameters:**
 
 ban_reason = reason the user was banned (multiple choice or OTHER), (own perspective) (type: discord choice)
 

@@ -88,6 +88,17 @@ Misusage of this command will result in a warning
 
 limit: number of messages you want to delete (type: integer)
 
+——————————————————————————-——————————————————————————-—————
+```/get_math_question```: Allows ALL users to get a random math question, then run ```/submit_answer``` to answer.
+
+PLANNED: A dropdown button feature is planned for answers instead of running two commands but this is what we’re doing for now.
+
+——————————————————————————-——————————————————————————-—————
+```/submit_answer```: Allows a user to submit their answer to the math question.
+
+**Parameters**
+
+answer: your answer to the math question (type: integer)
 
 
 
